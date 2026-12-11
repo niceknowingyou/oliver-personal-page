@@ -31,3 +31,8 @@ a:hover {
   text-decoration: underline;
   cursor: pointer;
 }
+
+.menu {
+  display: inline-block;
+  margin-bottom: 20px;
+}
