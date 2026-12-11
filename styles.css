@@ -16,10 +16,13 @@ img {
 
 
 body {
+  font-size: 20px;
   max-width: 800px;
   margin: auto;
   display: flex;
   flex-direction: column;
+  flex-wrap: wrap;
+  align-items: flex-start;
 }
 
 .entries {
@@ -49,7 +52,12 @@ a:hover {
 
 nav {
   position: fixed;
-  padding: 10px;
-  background: rgb(255, 252, 240);
-  border-radius: 10px;
+}
+
+section {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
 }
