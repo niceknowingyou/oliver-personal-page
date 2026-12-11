@@ -23,6 +23,7 @@ body {
   flex-direction: column;
   flex-wrap: wrap;
   align-items: flex-start;
+  padding: 20px;
 }
 
 .entries {
