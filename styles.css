@@ -29,42 +29,5 @@ a {
 a:hover {
   color: inherit;
   text-decoration: underline;
-  cursor:pointer;
-}
-
-.project-card {
-  display: flex;
-  align-items: center;
-  gap: 1rem;
-  margin-top: 1rem;
-  box-sizing: border-box;
-  padding: 0.75rem;
-  border: 1px solid currentColor;
-  text-decoration: none;
-}
-
-.project-card:hover {
-  text-decoration: none;
-}
-
-.project-card:focus-visible {
-  outline: 2px solid currentColor;
-  outline-offset: 3px;
-}
-
-.project-card__thumbnail {
-  flex: 0 0 auto;
-  width: 220px;
-  max-width: 50%;
-  height: auto;
-  display: block;
-}
-
-.project-card__content h2,
-.project-card__content p {
-  margin: 0;
-}
-
-.project-card__content p {
-  margin-top: 0.5rem;
+  cursor: pointer;
 }
