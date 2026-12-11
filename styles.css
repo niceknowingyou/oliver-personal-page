@@ -6,6 +6,9 @@
   */
 }
 
+html {
+  scroll-behavior: smooth;
+}
 
 img {
   border-radius: 10px;
@@ -40,4 +43,13 @@ a:hover {
 .name {
   display: inline-block;
   margin-top: 10px;
+}
+
+nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 10px;
+  box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
 }
