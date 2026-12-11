@@ -40,6 +40,18 @@ a:hover {
   cursor: pointer;
 }
 
+.name:hover {
+  color: deeppink;
+}
+
+.projects:hover {
+  color: steelblue;
+}
+
+.contact:hover {
+  color: olivedrab;
+}
+
 nav {
   color: rgb(0, 0, 0);
   position: fixed;
@@ -56,5 +68,13 @@ section {
   display: flex;
   flex-direction: column;
   justify-content: center;
+}
+
+.projectsH {
+  color: steelblue;
+}
+
+.contactH {
+  color: olivedrab;
 }
 
