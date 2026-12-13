@@ -12,6 +12,10 @@ html {
 
 img {
   border-radius: 10px;
+  max-width: 100%;
+  height: auto;
+  max-width: 100%;
+  height: auto;
 }
 
 body {
@@ -20,7 +24,6 @@ body {
   margin: auto;
   display: flex;
   flex-direction: column;
-  flex-wrap: wrap;
   align-items: flex-start;
 }
 
@@ -55,16 +58,22 @@ a:hover {
 nav {
   color: rgb(0, 0, 0);
   position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  margin: 0 auto;
+  max-width: 800px;
+  z-index: 10;
   background: rgb(255, 255, 255, 0.8);
   backdrop-filter: blur(10px);
-  width: 800px;
   display: flex;
   flex-direction: row;
+  flex-wrap: wrap;
   justify-content: center;
 }
 
 section {
-  height: 100vh;
+  min-height: 100vh;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -77,4 +86,3 @@ section {
 .contactH {
   color: olivedrab;
 }
-
