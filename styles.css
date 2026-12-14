@@ -98,3 +98,15 @@ section {
 .contactH {
   color: olivedrab;
 }
+
+.name.active {
+  color: deeppink;
+}
+
+.projects.active {
+  color: steelblue;
+}
+
+.contact.active {
+  color: olivedrab;
+}
