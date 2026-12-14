@@ -8,6 +8,7 @@
 
 html {
   scroll-behavior: smooth;
+  font-size: clamp(14px, 4vw, 20px);
 }
 
 img,
@@ -18,7 +19,7 @@ video {
 }
 
 body {
-  font-size: 20px;
+  font-size: 1rem;
   max-width: 800px;
   margin: auto;
   display: flex;
@@ -82,6 +83,9 @@ section {
   display: flex;
   flex-direction: column;
   justify-content: center;
+}
+
+.contact {
 }
 
 .projectsH {
