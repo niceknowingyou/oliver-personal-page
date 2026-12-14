@@ -41,6 +41,10 @@ p {
   padding: 20px;
 }
 
+.description {
+  text-align: center;
+}
+
 a:hover {
   color: inherit;
   text-decoration: underline;
