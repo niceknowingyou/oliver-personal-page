@@ -85,7 +85,10 @@ section {
   justify-content: center;
 }
 
-.contact {
+#contact {
+  justify-content: center;
+  align-items: center;
+  text-align: center;
 }
 
 .projectsH {
