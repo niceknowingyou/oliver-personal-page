@@ -1,9 +1,6 @@
 :root {
   font-family: monospace;
-  /*
-  background: rgb(255, 252, 240);
   color: rgb(16, 15, 15);
-  */
 }
 
 html {
@@ -52,15 +49,15 @@ a:hover {
 }
 
 .name:hover {
-  color: deeppink;
+  color: rgb(67, 133, 190);
 }
 
 .projects:hover {
-  color: steelblue;
+  color: rgb(208, 162, 21);
 }
 
 .contact:hover {
-  color: olivedrab;
+  color: rgb(135, 154, 57);
 }
 
 nav {
@@ -96,27 +93,27 @@ section {
 }
 
 .projectsH {
-  color: steelblue;
+  color: rgb(208, 162, 21);
 }
 
 .contactH {
-  color: olivedrab;
+  color: rgb(135, 154, 57);
 }
 
 .name.active {
-  color: deeppink;
+  color: rgb(67, 133, 190);
 }
 
 .projects.active {
-  color: steelblue;
+  color: rgb(208, 162, 21);
 }
 
 .contact.active {
-  color: olivedrab;
+  color: rgb(135, 154, 57);
 }
 
 .description {
   font-size: 0.8rem;
   padding: 0;
-  color: gray;
+  color: rgb(135, 133, 128);
 }
