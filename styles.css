@@ -8,14 +8,22 @@
 /* colors from flexoki: https://stephango.com/flexoki */
 :root {
   --paper: #fffcf0;
-  --black: #100f0f;
+  --light-grey: #cecdc3;
   --grey: #6f6e69;
-  --blue: #4385be;
+  --dark-grey: #282726;
+  --black: #100f0f;
+
+  --red: #d14d41;
+  --orange: #da702c;
   --yellow: #d0a215;
   --green: #879a39;
+  --cyan: #3aa99f;
+  --blue: #4385be;
+  --purple: #8b7ec8;
+  --magenta: #ce5d97;
 
   font-family: "Cabinet Grotesk", "Inter", sans-serif;
-  color: white;
+  color: var(--paper);
   background-color: var(--black);
 }
 
@@ -141,11 +149,9 @@ section {
 
 .hero-title {
   font-size: 13.5vw;
-  color: white;
   line-height: 0.9;
 }
 .hero-desc {
-  color: white;
   font-size: 5vw;
   margin: -8vw 0 0;
   font-weight: 700;
@@ -225,11 +231,11 @@ section {
   padding: 0;
   display: grid;
   place-items: center;
-  color: white;
+  color: var(--paper);
 }
 
 .badge:hover {
-  color: var(--yellow);
+  color: var(--magenta);
   text-decoration: none;
 }
 
