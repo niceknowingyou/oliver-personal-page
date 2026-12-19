@@ -15,7 +15,8 @@
   --green: #879a39;
 
   font-family: "Cabinet Grotesk", "Inter", sans-serif;
-  color: var(--black);
+  color: white;
+  background-color: var(--black);
 }
 
 html {
@@ -211,5 +212,51 @@ section {
   }
   h1 {
     font-size: 13vw;
+  }
+}
+
+/* spinning badge in the hero */
+.badge {
+  position: absolute;
+  top: 6vw;
+  right: 4vw;
+  width: clamp(120px, 18vw, 320px);
+  aspect-ratio: 1;
+  padding: 0;
+  display: grid;
+  place-items: center;
+  color: white;
+}
+
+.badge:hover {
+  color: var(--yellow);
+  text-decoration: none;
+}
+
+.badge svg {
+  position: absolute;
+  inset: 0;
+  animation: spin 14s linear infinite;
+}
+
+.badge text {
+  fill: currentColor;
+  font-size: 23px;
+  font-weight: 500;
+}
+
+.badge span {
+  font-size: clamp(2rem, 5vw, 5rem);
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .badge svg {
+    animation: none;
   }
 }
