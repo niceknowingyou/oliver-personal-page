@@ -149,63 +149,13 @@ section {
   z-index: -1; /* lägg videon bakom allt */
 }
 
-/* project grid: one column on phones, two on wider screens */
-.grid {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 3rem 2rem; /* space between rows, then between columns */
-}
-
-@media (min-width: 800px) {
-  .grid {
-    grid-template-columns: 1fr 1fr;
-  }
-}
-
-.project video {
-  width: 100%;
-}
-
-.project p {
-  margin: 0.75rem 0 0;
-  padding: 0;
-  font-size: 0.85rem;
-  line-height: 1.4;
-}
-
-/* about section: image on the left, text on the right on wider screens */
-@media (min-width: 800px) {
-  #index {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    column-gap: 4vw;
-    align-content: center;
-  }
-
-  #index img {
-    grid-row: 1 / 3;
-    width: 100%;
-  }
-
-  #index p {
-    margin: 0;
-    padding: 0 0 1.5rem;
-    align-self: end;
-  }
-
-  #index .description {
-    padding: 0;
-    align-self: start;
-    text-align: left;
-  }
-  h1 {
-    font-size: 13vw;
-  }
-}
-
 /* menu that pushes the page to the left */
 :root {
   --menu-width: min(420px, 80vw);
+}
+
+h1 {
+  font-size: 13vw;
 }
 
 body {
