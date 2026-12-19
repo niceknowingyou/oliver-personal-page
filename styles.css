@@ -166,6 +166,7 @@ body {
   position: relative;
   z-index: 1; /* the page lies on top of the menu until it moves */
   background: var(--black);
+  clip-path: inset(0); /* cuts off the blur at the page's edge */
   transition:
     transform 500ms cubic-bezier(0.7, 0, 0.2, 1),
     filter 500ms ease;
