@@ -173,7 +173,7 @@ body {
 
 .menu-open .page {
   transform: translateX(calc(-1 * var(--menu-width)));
-  filter: blur(8px);
+  filter: blur(20px);
 }
 
 nav.menu {
