@@ -48,10 +48,6 @@ a {
   transition: color 200ms ease;
 }
 
-p {
-  padding: 20px;
-}
-
 .description {
   text-align: center;
 }
@@ -84,7 +80,7 @@ nav {
   right: 0;
   margin: 0 auto;
   z-index: 10;
-  background: rgb(255, 255, 255, 0.8);
+  background: rgb(255, 255, 255, 0.5);
   backdrop-filter: blur(10px);
   display: flex;
   flex-direction: row;
@@ -136,14 +132,22 @@ section {
 
 #hero {
   justify-content: flex-end;
-  padding: 0 4vw;
+  padding: 0 4vw 4wv;
   overflow: hidden;
   position: relative;
+  isolation: isolate;
 }
 
 .hero-title {
   font-size: 13.5vw;
-  position: relative; /* håll texten över videon*/
+  color: white;
+  line-height: 0.9;
+}
+.hero-desc {
+  color: white;
+  font-size: 5vw;
+  margin: -8vw 0 0;
+  font-weight: 700;
 }
 
 .hero-video {
@@ -153,6 +157,7 @@ section {
   height: 100%;
   object-fit: cover;
   border-radius: 0;
+  z-index: -1; /* lägg videon bakom allt */
 }
 
 /* project grid: one column on phones, two on wider screens */
@@ -205,6 +210,6 @@ section {
     text-align: left;
   }
   h1 {
-    font-size: 18vw;
+    font-size: 13vw;
   }
 }
