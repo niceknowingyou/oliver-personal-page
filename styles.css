@@ -5,9 +5,17 @@
   font-display: swap;
 }
 
+/* colors from flexoki: https://stephango.com/flexoki */
 :root {
+  --paper: #fffcf0;
+  --black: #100f0f;
+  --grey: #6f6e69;
+  --blue: #4385be;
+  --yellow: #d0a215;
+  --green: #879a39;
+
   font-family: "Inter", sans-serif;
-  color: rgb(16, 15, 15);
+  color: var(--black);
 }
 
 html {
@@ -63,28 +71,28 @@ a:hover {
 }
 
 .name:hover {
-  color: rgb(67, 133, 190);
+  color: var(--blue);
 }
 
 .projects:hover {
-  color: rgb(208, 162, 21);
+  color: var(--yellow);
 }
 
 .contact:hover {
-  color: rgb(135, 154, 57);
+  color: var(--green);
 }
 
 nav {
   font-size: clamp(10px, 4vw, 20px);
   font-weight: bold;
-  color: rgb(0, 0, 0);
+  color: var(--black);
   position: fixed;
   top: 0;
   left: 0;
   right: 0;
   margin: 0 auto;
   z-index: 10;
-  background: rgb(255, 255, 255, 0.8);
+  background: rgb(255, 252, 240, 0.8); /* --paper, slightly see-through */
   backdrop-filter: blur(10px);
   display: flex;
   flex-direction: row;
@@ -98,8 +106,8 @@ section {
   flex-direction: column;
   justify-content: center;
   width: 100%;
-  max-width: 800px;
-  margin: 0 auto;
+  box-sizing: border-box;
+  padding: 4rem 4vw;
 }
 
 #contact {
@@ -109,32 +117,87 @@ section {
 }
 
 .projectsH {
-  color: rgb(208, 162, 21);
+  color: var(--yellow);
 }
 
 .contactH {
-  color: rgb(135, 154, 57);
+  color: var(--green);
 }
 
 .name.active {
-  color: rgb(67, 133, 190);
+  color: var(--blue);
 }
 
 .projects.active {
-  color: rgb(208, 162, 21);
+  color: var(--yellow);
 }
 
 .contact.active {
-  color: rgb(135, 154, 57);
+  color: var(--green);
 }
 
 .description {
   font-size: 0.8rem;
   padding: 0;
-  color: rgb(135, 133, 128);
+  color: var(--grey);
 }
 
 #hero {
   justify-content: flex-end;
-  max-width: none;
+  padding: 0 4vw;
+}
+
+.hero-title {
+  font-size: 13.5vw;
+}
+
+/* project grid: one column on phones, two on wider screens */
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 3rem 2rem; /* space between rows, then between columns */
+}
+
+@media (min-width: 800px) {
+  .grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.project video {
+  width: 100%;
+}
+
+.project p {
+  margin: 0.75rem 0 0;
+  padding: 0;
+  font-size: 0.85rem;
+  line-height: 1.4;
+}
+
+/* about section: image on the left, text on the right on wider screens */
+@media (min-width: 800px) {
+  #index {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 4vw;
+    align-content: center;
+  }
+
+  #index img {
+    grid-row: 1 / 3;
+    width: 100%;
+  }
+
+  #index p {
+    margin: 0;
+    padding: 0 0 1.5rem;
+    align-self: end;
+  }
+
+  #index .description {
+    padding: 0;
+    align-self: start;
+    text-align: left;
+  }
 }
