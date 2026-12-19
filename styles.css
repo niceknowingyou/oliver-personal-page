@@ -79,24 +79,6 @@ a:hover {
   color: var(--green);
 }
 
-nav {
-  font-size: clamp(10px, 4vw, 20px);
-  font-weight: bold;
-  color: var(--black);
-  position: fixed;
-  top: 0;
-  left: 0;
-  right: 0;
-  margin: 0 auto;
-  z-index: 10;
-  background: rgb(255, 255, 255, 0.5);
-  backdrop-filter: blur(10px);
-  display: flex;
-  flex-direction: row;
-  flex-wrap: wrap;
-  justify-content: center;
-}
-
 section {
   min-height: 100vh;
   display: flex;
@@ -221,48 +203,99 @@ section {
   }
 }
 
-/* spinning badge in the hero */
-.badge {
-  position: absolute;
-  top: 6vw;
-  right: 4vw;
-  width: clamp(120px, 18vw, 320px);
-  aspect-ratio: 1;
-  padding: 0;
-  display: grid;
-  place-items: center;
-  color: var(--paper);
+/* menu that pushes the page to the left */
+:root {
+  --menu-width: min(420px, 80vw);
 }
 
-.badge:hover {
-  color: var(--magenta);
-  text-decoration: none;
+body {
+  overflow-x: clip;
 }
 
-.badge svg {
-  position: absolute;
-  inset: 0;
-  animation: spin 14s linear infinite;
+.page {
+  position: relative;
+  z-index: 1; /* the page lies on top of the menu until it moves */
+  background: var(--black);
+  transition:
+    transform 500ms cubic-bezier(0.7, 0, 0.2, 1),
+    filter 500ms ease;
 }
 
-.badge text {
-  fill: currentColor;
-  font-size: 23px;
+.menu-open .page {
+  transform: translateX(calc(-1 * var(--menu-width)));
+  filter: blur(8px);
+}
+
+nav.menu {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: var(--menu-width);
+  box-sizing: border-box;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 0.5rem;
+  background: var(--dark-grey);
+  font-size: 2.5rem;
   font-weight: 500;
 }
 
-.badge span {
-  font-size: clamp(2rem, 5vw, 5rem);
+.menu a {
+  padding: 0;
 }
 
-@keyframes spin {
-  to {
-    transform: rotate(360deg);
-  }
+.menu-note {
+  margin: 0 4rem auto 0; /* auto pushes the links to the bottom */
+  padding: 0;
+  font-size: 1.25rem;
+}
+
+.menu-button {
+  position: fixed;
+  top: 1.5rem;
+  right: 1.5rem;
+  z-index: 2; /* always on top */
+  width: 3.5rem;
+  height: 3.5rem;
+  padding: 0;
+  border: none;
+  background: none;
+  color: var(--paper);
+  cursor: pointer;
+}
+
+/* the two lines in the icon */
+.menu-button span {
+  position: absolute;
+  left: 15%;
+  top: 50%;
+  width: 70%;
+  height: 4px;
+  margin-top: -2px;
+  background: currentColor;
+  transform: translateY(-6px);
+  transition: transform 300ms ease;
+}
+
+.menu-button span:last-child {
+  transform: translateY(6px);
+}
+
+/* the lines turn into an X */
+.menu-open .menu-button span {
+  transform: rotate(45deg);
+}
+
+.menu-open .menu-button span:last-child {
+  transform: rotate(-45deg);
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .badge svg {
-    animation: none;
+  .page,
+  .menu-button span {
+    transition: none;
   }
 }

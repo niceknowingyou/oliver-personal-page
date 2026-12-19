@@ -11,16 +11,24 @@
     />
     <link rel="stylesheet" href="styles.css" />
     <script src="nav.js" defer></script>
+    <script src="menu.js" defer></script>
   </head>
 
   <body>
-    <!--
-    <nav>
-      <a class="name" href="#hero">/oliver karlström</a>
+    <button class="menu-button" aria-label="menu" aria-expanded="false">
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="menu" inert>
+      <p class="menu-note">looking for an internship, get in touch!</p>
+      <a class="name" href="#hero">/home</a>
       <a class="projects" href="#projects">/projects</a>
       <a class="contact" href="#contact">/contact</a>
     </nav>
--->
+
+    <!-- everything that gets pushed to the left -->
+    <main class="page">
 
     <section id="hero">
       <video
@@ -31,26 +39,13 @@
         playsinline
         aria-hidden="true"
       >
-        <source src="walking-demo.webm" type="video/webm" />
-        <source src="walking-demo.mp4" type="video/mp4" />
+        <source src="hero-video.webm" type="video/webm" />
+        <source src="hero-video.mp4" type="video/mp4" />
       </video>
       <h1 class="hero-title">oliver karlström</h1>
       <p class="hero-desc" class="hero-desc">
         design, development, video & audio.
       </p>
-
-      <!-- spinning badge -->
-      <a class="badge" href="#contact" aria-label="looking for an internship, contact me">
-        <svg viewBox="0 0 200 200" aria-hidden="true">
-          <defs>
-            <path id="circle" d="M 100,100 m -75,0 a 75,75 0 1,1 150,0 a 75,75 0 1,1 -150,0" />
-          </defs>
-          <text textLength="462">
-            <textPath href="#circle">looking for an internship • get in touch • </textPath>
-          </text>
-        </svg>
-        <span>↓</span>
-      </a>
     </section>
     <!--
     <section id="index">
@@ -209,5 +204,6 @@
       </h3>
       <!--          <h1><a href="https://github.com/niceknowingyou">/github</a></h1> !-->
     </section>
+    </main>
   </body>
 </html>
