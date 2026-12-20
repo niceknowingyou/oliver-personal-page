@@ -25,6 +25,7 @@
   font-family: "Cabinet Grotesk", "Inter", sans-serif;
   color: var(--paper);
   background-color: var(--black);
+  line-height: 0.9;
 }
 
 html {
