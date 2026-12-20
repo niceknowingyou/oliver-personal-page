@@ -113,7 +113,7 @@ section {
 .projectsH {
   color: var(--yellow);
   margin-top: 0;
-  margin-bottom: 0;
+  margin-bottom: 2vw;
 }
 
 .contactH {
