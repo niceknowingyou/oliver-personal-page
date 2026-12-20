@@ -83,6 +83,10 @@ a:hover {
   color: var(--blue);
 }
 
+.about:hover {
+  color: var(--magenta);
+}
+
 .projects:hover {
   color: var(--yellow);
 }
@@ -116,6 +120,10 @@ section {
 
 .name.active {
   color: var(--blue);
+}
+
+.about.active {
+  color: var(--magenta);
 }
 
 .projects.active {
@@ -209,6 +217,10 @@ h1 {
 
 h2 {
   font-size: 7vw;
+}
+
+h3 {
+  font-size: 5vw;
 }
 
 p {
@@ -321,6 +333,16 @@ nav.menu {
   transition-delay: calc((var(--i) + var(--start, 0)) * 120ms);
 }
 
+/* calmer version for longer texts: line by line with less blur */
+.reveal-lines {
+  --start: 3; /* waits a little for the heading above */
+}
+
+.reveal-lines .word {
+  filter: blur(4px);
+  transform: translateY(-0.3em);
+}
+
 /* the description waits for the name */
 .hero-desc {
   --start: 3;
@@ -335,5 +357,11 @@ nav.menu {
 @media (prefers-reduced-motion: reduce) {
   .reveal .word {
     transition: none;
+  }
+}
+
+@media (hover: hover) {
+  body:not(.menu-open) .menu-button:hover ~ .page {
+    filter: blur(3px);
   }
 }

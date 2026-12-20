@@ -1,9 +1,27 @@
 // text with class="reveal" appears word by word when it enters the screen
+// add "reveal-lines" too, and it appears line by line instead (for longer texts)
+
+// gives all words on the same line the same number, so they move together
+function numberByLine(text) {
+  let line = -1;
+  let lastTop = null;
+
+  text.querySelectorAll(".word").forEach((word) => {
+    if (word.offsetTop !== lastTop) {
+      line++;
+      lastTop = word.offsetTop;
+    }
+    word.style.setProperty("--i", line);
+  });
+}
 
 const revealObserver = new IntersectionObserver(
   (entries) => {
     entries.forEach((entry) => {
       if (entry.isIntersecting) {
+        if (entry.target.classList.contains("reveal-lines")) {
+          numberByLine(entry.target);
+        }
         entry.target.classList.add("visible"); // the css does the animation
         revealObserver.unobserve(entry.target); // only play it once
       }
