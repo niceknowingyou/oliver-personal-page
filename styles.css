@@ -155,6 +155,7 @@ section {
 .about-text h2 {
   margin: 0 0 1rem; /* only space below the heading */
   line-height: 1;
+  color: var(--magenta);
 }
 
 #about img {
@@ -207,7 +208,7 @@ h1 {
 }
 
 h2 {
-  font-size: 8vw;
+  font-size: 7vw;
 }
 
 p {
