@@ -81,7 +81,6 @@ a:hover {
 }
 
 section {
-  min-height: 100vh;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -123,6 +122,7 @@ section {
 }
 
 #hero {
+  min-height: 100svh; /* only the hero fills the whole screen */
   justify-content: flex-end;
   padding: 0 4vw 4wv;
   overflow: hidden;
@@ -130,6 +130,25 @@ section {
   isolation: isolate;
 }
 
+#about {
+  flex-direction: row;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 4vw; /* utrymme mellan text och bild */
+}
+
+.about-text {
+  flex: 1;
+}
+
+.about-text h2 {
+  margin: 0 0 1rem; /* only space below the heading */
+  line-height: 1;
+}
+
+#about img {
+  width: 40%; /* keeps the image from squeezing the text */
+}
 .hero-title {
   font-size: 13.5vw;
   line-height: 0.9;
@@ -157,6 +176,14 @@ section {
 
 h1 {
   font-size: 13vw;
+}
+
+h2 {
+  font-size: 8vw;
+}
+
+p {
+  font-size: 2vw;
 }
 
 body {
