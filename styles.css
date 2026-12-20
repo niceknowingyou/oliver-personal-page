@@ -365,3 +365,45 @@ nav.menu {
     filter: blur(3px);
   }
 }
+
+/* the project videos in a grid, see videos.js */
+.video-grid {
+  --gap: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap);
+  width: 100%;
+  max-width: 1400px;
+  margin: 2rem auto 0;
+}
+
+.video-row {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--gap);
+}
+
+/* wider videos get more of the row, so all videos in a row get the same height */
+.video-row video {
+  flex: var(--ratio) 1 0;
+  min-width: 0;
+  transition: filter 400ms ease;
+}
+
+@media (hover: hover) {
+  .video-grid:has(video:hover) video:not(:hover) {
+    filter: blur(8px);
+  }
+}
+
+/* phones: one video per row */
+@media (max-width: 700px) {
+  .video-row {
+    flex-direction: column;
+  }
+
+  .video-row video {
+    flex: none;
+    width: 100%;
+  }
+}
