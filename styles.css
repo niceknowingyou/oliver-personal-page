@@ -112,10 +112,14 @@ section {
 
 .projectsH {
   color: var(--yellow);
+  margin-top: 0;
+  margin-bottom: 0;
 }
 
 .contactH {
   color: var(--green);
+  margin-top: 0;
+  margin-bottom: 0;
 }
 
 .name.active {
