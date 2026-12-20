@@ -5,6 +5,15 @@
   font-display: swap;
 }
 
+/* accent font, same italic as on kenyzachelin.com (open font license) */
+@font-face {
+  font-family: "EB Garamond";
+  src: url("eb-garamond-italic.woff2") format("woff2");
+  font-weight: 400 800;
+  font-style: italic;
+  font-display: swap;
+}
+
 /* colors from flexoki: https://stephango.com/flexoki */
 :root {
   --paper: #fffcf0;
@@ -22,7 +31,9 @@
   --purple: #8b7ec8;
   --magenta: #ce5d97;
 
-  font-family: "Cabinet Grotesk", "Inter", sans-serif;
+  --font-accent: "EB Garamond", Georgia, serif;
+
+  font-family: "Satoshi", "Inter", sans-serif;
   color: var(--paper);
   background-color: var(--black);
   line-height: 0.9;
@@ -157,6 +168,23 @@ section {
   font-size: 5vw;
   margin: -8vw 0 0;
   font-weight: 700;
+  font-family: var(--font-accent);
+}
+
+.design {
+  color: var(--magenta);
+}
+
+.development {
+  color: var(--cyan);
+}
+
+.video {
+  color: var(--green);
+}
+
+.audio {
+  color: var(--yellow);
 }
 
 .hero-video {
