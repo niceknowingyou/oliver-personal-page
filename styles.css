@@ -110,6 +110,11 @@ section {
   text-align: center;
 }
 
+.contact-links {
+  margin-top: 0vw;
+  margin-bottom: 2vw;
+}
+
 .projectsH {
   color: var(--yellow);
   margin-top: 0;
