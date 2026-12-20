@@ -307,3 +307,33 @@ nav.menu {
     transition: none;
   }
 }
+
+/* words that fall down, fade in and get sharp one by one, see reveal.js */
+.reveal .word {
+  display: inline-block;
+  opacity: 0;
+  filter: blur(12px);
+  transform: translateY(-0.4em);
+  transition:
+    opacity 800ms ease,
+    filter 800ms ease,
+    transform 800ms cubic-bezier(0.2, 0.8, 0.2, 1);
+  transition-delay: calc((var(--i) + var(--start, 0)) * 120ms);
+}
+
+/* the description waits for the name */
+.hero-desc {
+  --start: 3;
+}
+
+.reveal.visible .word {
+  opacity: 1;
+  filter: blur(0);
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal .word {
+    transition: none;
+  }
+}
